@@ -42,7 +42,7 @@
   <g>
     <rect x="835" y="115" width="390" height="170" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
     <text x="860" y="150" class="head">OpenAIServerModel</text>
-    <text x="860" y="180" class="body">gpt-4.1-mini via Vocareum endpoint</text>
+    <text x="860" y="180" class="body">gpt-4o-mini via Vocareum endpoint</text>
     <text x="860" y="210" class="body">Selects a query or drafts the final answer</text>
     <text x="860" y="246" class="small">Credential loaded locally from ignored .env</text>
   </g>

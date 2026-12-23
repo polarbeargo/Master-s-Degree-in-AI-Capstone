@@ -1,0 +1,692 @@
+{
+  "data_source": "historical public-data replays: Building Data Genome Project 2 and UCI Appliances Energy Prediction",
+  "dataset_runs": [
+    {
+      "dataset_id": "bdg2_panther_office",
+      "dataset_name": "BDG2 Panther office electricity",
+      "source": {
+        "dataset_name": "Building Data Genome Project 2",
+        "dataset_id": "bdg2_panther_office",
+        "source_url": "https://github.com/buds-lab/building-data-genome-project-2/tree/9b97ccbe90096aff42ed4fd6493bf7ae692d7118",
+        "energy_file": "data/real_world/bdg2/bdg2_electricity_sample.csv",
+        "weather_file": "data/real_world/bdg2/bdg2_weather_panther.csv",
+        "metadata_file": "data/real_world/bdg2/bdg2_building_metadata.csv",
+        "building_id": "Panther_office_Hannah",
+        "site_id": "Panther",
+        "building_type": "Office",
+        "timezone": "US/Eastern",
+        "energy_interpretation": "source hourly electricity meter field in kWh",
+        "temperature_sensor": null,
+        "comfort_policy_eligible": false,
+        "historical_replay": true,
+        "limitations": [
+          "No compatible indoor-temperature or measured-occupancy signal.",
+          "Timestamps are naive as supplied; the metadata time zone is US/Eastern.",
+          "A single office meter does not represent whole-building HVAC use."
+        ]
+      },
+      "replay_period": {
+        "start": "2016-01-01 00:00:00",
+        "end": "2017-12-31 23:00:00",
+        "rows": 17544
+      },
+      "quality": {
+        "rows_received": 17544,
+        "invalid_or_missing_values": 15,
+        "values_imputed": 7,
+        "unresolved_values": 8,
+        "data_ready": true
+      },
+      "statistical_context": {
+        "energy_mean_kwh": 5.396428265951988,
+        "energy_median_kwh": 4.7619,
+        "energy_std_kwh": 4.223737412717907,
+        "energy_weather_correlation": 0.58970320394678,
+        "energy_occupancy_correlation": null,
+        "mean_energy_by_hour_kwh": {
+          "0": 4.017174657534246,
+          "1": 3.967431190150479,
+          "2": 3.8430679890560877,
+          "3": 3.7813177838577294,
+          "4": 3.7497344733242133,
+          "5": 3.692182352941176,
+          "6": 3.615704924760602,
+          "7": 3.2875274965800276,
+          "8": 3.0983871409028727,
+          "9": 3.8783532147742816,
+          "10": 4.907280437756498,
+          "11": 5.7480775649794795,
+          "12": 6.720233789329685,
+          "13": 7.426331600547195,
+          "14": 7.835608207934337,
+          "15": 7.999301778385773,
+          "16": 7.767433105335157,
+          "17": 7.534770041039672,
+          "18": 7.59029097127223,
+          "19": 7.161479252165983,
+          "20": 6.665570542635659,
+          "21": 6.237764746227709,
+          "22": 4.761686968449932,
+          "23": 4.22303621399177
+        },
+        "interpretation_note": "Descriptive associations only; not causal effects."
+      },
+      "forecast_evaluation": {
+        "training_rows": 12252,
+        "calibration_rows": 2625,
+        "test_rows": 2626,
+        "model_mae_kwh": 0.9602044414700235,
+        "persistence_baseline_mae_kwh": 1.0748582635186597,
+        "model_rmse_kwh": 1.3885839420123134,
+        "calibration_abs_error_p99_kwh": 4.748402603911435,
+        "test_period_start": "2017-09-13 14:00:00",
+        "test_period_end": "2017-12-31 23:00:00"
+      },
+      "latest_operator_review": {
+        "status": "no_alert",
+        "action_for_operator": "No energy anomaly crossed the configured review threshold. Comfort could not be assessed because a compatible indoor sensor is unavailable.",
+        "evidence": {
+          "latest_timestamp": "2017-12-31 23:00:00",
+          "as_of": "2017-12-31 23:00:00",
+          "data_age_hours": 0.0,
+          "indoor_temp_c": null,
+          "outdoor_temp_c": 13.9,
+          "comfort_policy_assessable": false,
+          "observed_energy_kwh": 3.3686,
+          "expected_energy_kwh": 3.2714982302263693,
+          "energy_residual_kwh": 0.0971017697736305,
+          "calibrated_residual_limit_kwh": 4.748402603911435,
+          "comfort_limit_c": null,
+          "energy_anomaly": false,
+          "comfort_breach": null,
+          "next_hour_forecast_kwh": 3.411675745220056,
+          "eligible_for_operator_review": true,
+          "requires_escalation": false,
+          "reasons": [
+            "comfort is not assessed because the available temperature signal does not support the configured comfort policy"
+          ],
+          "provenance": {
+            "dataset_name": "Building Data Genome Project 2",
+            "dataset_id": "bdg2_panther_office",
+            "source_url": "https://github.com/buds-lab/building-data-genome-project-2/tree/9b97ccbe90096aff42ed4fd6493bf7ae692d7118",
+            "energy_file": "data/real_world/bdg2/bdg2_electricity_sample.csv",
+            "weather_file": "data/real_world/bdg2/bdg2_weather_panther.csv",
+            "metadata_file": "data/real_world/bdg2/bdg2_building_metadata.csv",
+            "building_id": "Panther_office_Hannah",
+            "site_id": "Panther",
+            "building_type": "Office",
+            "timezone": "US/Eastern",
+            "energy_interpretation": "source hourly electricity meter field in kWh",
+            "temperature_sensor": null,
+            "comfort_policy_eligible": false,
+            "historical_replay": true,
+            "limitations": [
+              "No compatible indoor-temperature or measured-occupancy signal.",
+              "Timestamps are naive as supplied; the metadata time zone is US/Eastern.",
+              "A single office meter does not represent whole-building HVAC use."
+            ]
+          }
+        },
+        "limitations": [
+          "Historical public-data replay; not a live building assessment.",
+          "Forecast and anomaly scores do not establish equipment failure.",
+          "No HVAC control or work-order action is available."
+        ],
+        "llm_orchestration": {
+          "status": "completed",
+          "alert_relation": "neither",
+          "agent_alert_relation": "neither",
+          "agent_relation_warning": null,
+          "explanation": "No compatible indoor-temperature reading is available. The energy indicator is not flagged: observed energy was 3.37 kWh versus expected 3.27 kWh, with residual 0.10 kWh against the calibrated limit 4.75 kWh.",
+          "signal_disagreement": "Comfort status is unavailable or not policy-validated; no agreement or conflict with the energy indicator can be concluded.",
+          "tool_calls": [
+            "read_assessment",
+            "read_statistics",
+            "read_forecast_metrics"
+          ],
+          "selection_retry_count": 0,
+          "evidence_packet": {
+            "alert_explanation": {
+              "text": "No compatible indoor-temperature reading is available. The energy indicator is not flagged: observed energy was 3.37 kWh versus expected 3.27 kWh, with residual 0.10 kWh against the calibrated limit 4.75 kWh.",
+              "sources": [
+                {
+                  "id": "outdoor_temperature_c",
+                  "value": 13.9,
+                  "unit": "C",
+                  "source": "data/real_world/bdg2/bdg2_weather_panther.csv"
+                },
+                {
+                  "id": "observed_energy_kwh",
+                  "value": 3.3686,
+                  "unit": "kWh",
+                  "source": "data/real_world/bdg2/bdg2_electricity_sample.csv"
+                },
+                {
+                  "id": "expected_energy_kwh",
+                  "value": 3.2714982302263693,
+                  "unit": "kWh",
+                  "source": "forecast.model"
+                },
+                {
+                  "id": "energy_residual_kwh",
+                  "value": 0.0971017697736305,
+                  "unit": "kWh",
+                  "source": "assessment.energy_residual_kwh"
+                },
+                {
+                  "id": "energy_residual_limit_kwh",
+                  "value": 4.748402603911435,
+                  "unit": "kWh",
+                  "source": "assessment.calibrated_residual_limit_kwh"
+                },
+                {
+                  "id": "energy_anomaly",
+                  "value": false,
+                  "unit": null,
+                  "source": "assessment.energy_anomaly"
+                }
+              ]
+            },
+            "agent_selected_evidence": [
+              {
+                "id": "comfort_policy_assessable",
+                "value": false,
+                "unit": null,
+                "source": "assessment.comfort_policy_assessable"
+              },
+              {
+                "id": "data_age_hours",
+                "value": 0.0,
+                "unit": "hours",
+                "source": "assessment.data_age_hours"
+              },
+              {
+                "id": "dataset_name",
+                "value": "Building Data Genome Project 2",
+                "unit": null,
+                "source": "provenance.dataset_name"
+              },
+              {
+                "id": "dataset_source_url",
+                "value": "https://github.com/buds-lab/building-data-genome-project-2/tree/9b97ccbe90096aff42ed4fd6493bf7ae692d7118",
+                "unit": null,
+                "source": "provenance.source_url"
+              },
+              {
+                "id": "energy_anomaly",
+                "value": false,
+                "unit": null,
+                "source": "assessment.energy_anomaly"
+              },
+              {
+                "id": "energy_mean_kwh",
+                "value": 5.396428265951988,
+                "unit": "kWh",
+                "source": "statistics.energy_mean_kwh"
+              },
+              {
+                "id": "energy_median_kwh",
+                "value": 4.7619,
+                "unit": "kWh",
+                "source": "statistics.energy_median_kwh"
+              },
+              {
+                "id": "model_mae_kwh",
+                "value": 0.9602044414700235,
+                "unit": "kWh",
+                "source": "metrics.model_mae_kwh"
+              },
+              {
+                "id": "latest_timestamp",
+                "value": "2017-12-31 23:00:00",
+                "unit": null,
+                "source": "assessment.latest_timestamp"
+              }
+            ],
+            "missing_evidence": [
+              {
+                "id": "equipment_status",
+                "description": "No equipment-level status telemetry is included."
+              },
+              {
+                "id": "maintenance_history",
+                "description": "No maintenance or repair records are included."
+              },
+              {
+                "id": "measured_occupancy",
+                "description": "No measured occupancy signal is included."
+              },
+              {
+                "id": "indoor_temperature_sensor",
+                "description": "No compatible indoor-temperature sensor reading is available."
+              },
+              {
+                "id": "indoor_temperature_c",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "comfort_limit_c",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "comfort_breach",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "occupancy_correlation",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "temperature_sensor_description",
+                "description": "Required assessment value was unavailable."
+              }
+            ],
+            "deterministic_reference": {
+              "policy_status": "no_alert",
+              "alert_relation": "neither",
+              "required_evidence_ids": [
+                "policy_status",
+                "energy_anomaly",
+                "data_age_hours",
+                "observed_energy_kwh",
+                "expected_energy_kwh",
+                "energy_residual_kwh",
+                "energy_residual_limit_kwh",
+                "dataset_name",
+                "energy_source_file",
+                "outdoor_temperature_c"
+              ],
+              "recommended_missing_context_ids": [
+                "equipment_status",
+                "maintenance_history",
+                "indoor_temperature_sensor"
+              ]
+            },
+            "evaluation": {
+              "accuracy": {
+                "score": 0.917,
+                "relation_matches_policy_signals": true,
+                "citation_integrity": 1.0,
+                "missing_context_precision": 0.75
+              },
+              "usefulness": {
+                "score": 0.453,
+                "relevant_evidence_precision": 0.333,
+                "relevant_evidence_recall": 0.3,
+                "relevant_evidence_f1": 0.316,
+                "recommended_missing_context_recall": 1.0
+              },
+              "evaluation_note": "Deterministic structural proxies against a rule-based reference; not a human-operator study or a measure of field performance."
+            }
+          }
+        }
+      },
+      "stale_replay": {
+        "status": "blocked_data_quality_or_freshness",
+        "action_for_operator": "Do not use this assessment; verify or restore current sensor data."
+      },
+      "evaluation_rows_preview": [
+        {
+          "timestamp": "2017-12-31 21:00:00",
+          "actual_kwh": 3.3546,
+          "forecast_kwh": 3.3860012113519637,
+          "persistence_kwh": 3.4087
+        },
+        {
+          "timestamp": "2017-12-31 22:00:00",
+          "actual_kwh": 3.2876,
+          "forecast_kwh": 3.4217047351190453,
+          "persistence_kwh": 3.3546
+        },
+        {
+          "timestamp": "2017-12-31 23:00:00",
+          "actual_kwh": 3.3686,
+          "forecast_kwh": 3.2714982302263693,
+          "persistence_kwh": 3.2876
+        }
+      ]
+    },
+    {
+      "dataset_id": "uci_appliances_residence",
+      "dataset_name": "UCI Appliances Energy Prediction residence",
+      "source": {
+        "dataset_name": "UCI Appliances Energy Prediction",
+        "dataset_id": "uci_appliances_residence",
+        "source_url": "https://doi.org/10.24432/C5VC8G",
+        "energy_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+        "weather_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+        "temperature_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+        "energy_interpretation": "Appliances Wh per ten-minute sample, summed over six complete samples and converted to hourly kWh",
+        "temperature_sensor": "T1 kitchen sensor; six ten-minute values averaged hourly",
+        "comfort_policy_eligible": false,
+        "historical_replay": true,
+        "limitations": [
+          "Residential appliance energy is not HVAC or whole-building energy.",
+          "T1 is a kitchen sensor and is not an approved comfort-safety sensor.",
+          "The archive does not provide measured occupancy."
+        ]
+      },
+      "replay_period": {
+        "start": "2016-01-11 18:00:00",
+        "end": "2016-05-27 18:00:00",
+        "rows": 3289
+      },
+      "quality": {
+        "rows_received": 3289,
+        "invalid_or_missing_values": 0,
+        "values_imputed": 0,
+        "unresolved_values": 0,
+        "data_ready": true
+      },
+      "statistical_context": {
+        "energy_mean_kwh": 0.5860687138948009,
+        "energy_median_kwh": 0.38,
+        "energy_std_kwh": 0.48611451335511763,
+        "energy_weather_correlation": 0.12445615810693189,
+        "energy_occupancy_correlation": null,
+        "mean_energy_by_hour_kwh": {
+          "0": 0.34189781021897814,
+          "1": 0.3167153284671533,
+          "2": 0.307956204379562,
+          "3": 0.2944525547445256,
+          "4": 0.28941605839416057,
+          "5": 0.29613138686131385,
+          "6": 0.3164233576642336,
+          "7": 0.3462773722627737,
+          "8": 0.47189781021897814,
+          "9": 0.6368613138686131,
+          "10": 0.6767153284671532,
+          "11": 0.7522627737226277,
+          "12": 0.7987591240875913,
+          "13": 0.7418248175182481,
+          "14": 0.7484671532846716,
+          "15": 0.6497080291970804,
+          "16": 0.634963503649635,
+          "17": 0.7194160583941606,
+          "18": 0.9681159420289854,
+          "19": 1.1404379562043796,
+          "20": 0.8583941605839416,
+          "21": 0.7618978102189781,
+          "22": 0.578978102189781,
+          "23": 0.4148905109489051
+        },
+        "interpretation_note": "Descriptive associations only; not causal effects."
+      },
+      "forecast_evaluation": {
+        "training_rows": 2285,
+        "calibration_rows": 490,
+        "test_rows": 490,
+        "model_mae_kwh": 0.19619727313909865,
+        "persistence_baseline_mae_kwh": 0.18757142857142858,
+        "model_rmse_kwh": 0.3367023318309262,
+        "calibration_abs_error_p99_kwh": 1.350029322401557,
+        "test_period_start": "2016-05-07 09:00:00",
+        "test_period_end": "2016-05-27 18:00:00"
+      },
+      "latest_operator_review": {
+        "status": "no_alert",
+        "action_for_operator": "No energy anomaly crossed the configured review threshold. Comfort could not be assessed because a compatible indoor sensor is unavailable.",
+        "evidence": {
+          "latest_timestamp": "2016-05-27 18:00:00",
+          "as_of": "2016-05-27 18:00:00",
+          "data_age_hours": 0.0,
+          "indoor_temp_c": 25.53333333333333,
+          "outdoor_temp_c": 22.666666666666668,
+          "comfort_policy_assessable": false,
+          "observed_energy_kwh": 1.08,
+          "expected_energy_kwh": 1.5136068835678214,
+          "energy_residual_kwh": -0.4336068835678213,
+          "calibrated_residual_limit_kwh": 1.350029322401557,
+          "comfort_limit_c": null,
+          "energy_anomaly": false,
+          "comfort_breach": null,
+          "next_hour_forecast_kwh": 1.4277740790459534,
+          "eligible_for_operator_review": true,
+          "requires_escalation": false,
+          "reasons": [
+            "comfort is not assessed because the available temperature signal does not support the configured comfort policy"
+          ],
+          "provenance": {
+            "dataset_name": "UCI Appliances Energy Prediction",
+            "dataset_id": "uci_appliances_residence",
+            "source_url": "https://doi.org/10.24432/C5VC8G",
+            "energy_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+            "weather_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+            "temperature_file": "data/real_world/uci_appliances/appliances_energy_prediction.zip",
+            "energy_interpretation": "Appliances Wh per ten-minute sample, summed over six complete samples and converted to hourly kWh",
+            "temperature_sensor": "T1 kitchen sensor; six ten-minute values averaged hourly",
+            "comfort_policy_eligible": false,
+            "historical_replay": true,
+            "limitations": [
+              "Residential appliance energy is not HVAC or whole-building energy.",
+              "T1 is a kitchen sensor and is not an approved comfort-safety sensor.",
+              "The archive does not provide measured occupancy."
+            ]
+          }
+        },
+        "limitations": [
+          "Historical public-data replay; not a live building assessment.",
+          "Forecast and anomaly scores do not establish equipment failure.",
+          "No HVAC control or work-order action is available."
+        ],
+        "llm_orchestration": {
+          "status": "completed",
+          "alert_relation": "neither",
+          "agent_alert_relation": "neither",
+          "agent_relation_warning": null,
+          "explanation": "The available indoor-temperature reading (25.5 C) is context only; its sensor and threshold are not validated for a comfort-safety decision. The energy indicator is not flagged: observed energy was 1.08 kWh versus expected 1.51 kWh, with residual -0.43 kWh against the calibrated limit 1.35 kWh.",
+          "signal_disagreement": "Comfort status is unavailable or not policy-validated; no agreement or conflict with the energy indicator can be concluded.",
+          "tool_calls": [
+            "read_assessment",
+            "read_statistics",
+            "read_forecast_metrics"
+          ],
+          "selection_retry_count": 0,
+          "evidence_packet": {
+            "alert_explanation": {
+              "text": "The available indoor-temperature reading (25.5 C) is context only; its sensor and threshold are not validated for a comfort-safety decision. The energy indicator is not flagged: observed energy was 1.08 kWh versus expected 1.51 kWh, with residual -0.43 kWh against the calibrated limit 1.35 kWh.",
+              "sources": [
+                {
+                  "id": "indoor_temperature_c",
+                  "value": 25.53333333333333,
+                  "unit": "C",
+                  "source": "data/real_world/uci_appliances/appliances_energy_prediction.zip"
+                },
+                {
+                  "id": "outdoor_temperature_c",
+                  "value": 22.666666666666668,
+                  "unit": "C",
+                  "source": "data/real_world/uci_appliances/appliances_energy_prediction.zip"
+                },
+                {
+                  "id": "observed_energy_kwh",
+                  "value": 1.08,
+                  "unit": "kWh",
+                  "source": "data/real_world/uci_appliances/appliances_energy_prediction.zip"
+                },
+                {
+                  "id": "expected_energy_kwh",
+                  "value": 1.5136068835678214,
+                  "unit": "kWh",
+                  "source": "forecast.model"
+                },
+                {
+                  "id": "energy_residual_kwh",
+                  "value": -0.4336068835678213,
+                  "unit": "kWh",
+                  "source": "assessment.energy_residual_kwh"
+                },
+                {
+                  "id": "energy_residual_limit_kwh",
+                  "value": 1.350029322401557,
+                  "unit": "kWh",
+                  "source": "assessment.calibrated_residual_limit_kwh"
+                },
+                {
+                  "id": "energy_anomaly",
+                  "value": false,
+                  "unit": null,
+                  "source": "assessment.energy_anomaly"
+                }
+              ]
+            },
+            "agent_selected_evidence": [
+              {
+                "id": "comfort_policy_assessable",
+                "value": false,
+                "unit": null,
+                "source": "assessment.comfort_policy_assessable"
+              },
+              {
+                "id": "data_age_hours",
+                "value": 0.0,
+                "unit": "hours",
+                "source": "assessment.data_age_hours"
+              },
+              {
+                "id": "dataset_name",
+                "value": "UCI Appliances Energy Prediction",
+                "unit": null,
+                "source": "provenance.dataset_name"
+              },
+              {
+                "id": "dataset_source_url",
+                "value": "https://doi.org/10.24432/C5VC8G",
+                "unit": null,
+                "source": "provenance.source_url"
+              },
+              {
+                "id": "energy_anomaly",
+                "value": false,
+                "unit": null,
+                "source": "assessment.energy_anomaly"
+              },
+              {
+                "id": "energy_mean_kwh",
+                "value": 0.5860687138948009,
+                "unit": "kWh",
+                "source": "statistics.energy_mean_kwh"
+              },
+              {
+                "id": "energy_median_kwh",
+                "value": 0.38,
+                "unit": "kWh",
+                "source": "statistics.energy_median_kwh"
+              },
+              {
+                "id": "energy_residual_kwh",
+                "value": -0.4336068835678213,
+                "unit": "kWh",
+                "source": "assessment.energy_residual_kwh"
+              },
+              {
+                "id": "energy_std_kwh",
+                "value": 0.48611451335511763,
+                "unit": "kWh",
+                "source": "statistics.energy_std_kwh"
+              },
+              {
+                "id": "latest_timestamp",
+                "value": "2016-05-27 18:00:00",
+                "unit": null,
+                "source": "assessment.latest_timestamp"
+              }
+            ],
+            "missing_evidence": [
+              {
+                "id": "equipment_status",
+                "description": "No equipment-level status telemetry is included."
+              },
+              {
+                "id": "measured_occupancy",
+                "description": "No measured occupancy signal is included."
+              },
+              {
+                "id": "indoor_temperature_sensor",
+                "description": "No compatible indoor-temperature sensor reading is available."
+              },
+              {
+                "id": "comfort_policy_compatibility",
+                "description": "The available temperature sensor and threshold are not validated for a comfort-safety decision."
+              },
+              {
+                "id": "comfort_limit_c",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "comfort_breach",
+                "description": "Required assessment value was unavailable."
+              },
+              {
+                "id": "occupancy_correlation",
+                "description": "Required assessment value was unavailable."
+              }
+            ],
+            "deterministic_reference": {
+              "policy_status": "no_alert",
+              "alert_relation": "neither",
+              "required_evidence_ids": [
+                "policy_status",
+                "energy_anomaly",
+                "data_age_hours",
+                "indoor_temperature_c",
+                "observed_energy_kwh",
+                "expected_energy_kwh",
+                "energy_residual_kwh",
+                "energy_residual_limit_kwh",
+                "dataset_name",
+                "energy_source_file",
+                "outdoor_temperature_c"
+              ],
+              "recommended_missing_context_ids": [
+                "equipment_status",
+                "maintenance_history",
+                "comfort_policy_compatibility"
+              ]
+            },
+            "evaluation": {
+              "accuracy": {
+                "score": 0.833,
+                "relation_matches_policy_signals": true,
+                "citation_integrity": 1.0,
+                "missing_context_precision": 0.5
+              },
+              "usefulness": {
+                "score": 0.438,
+                "relevant_evidence_precision": 0.4,
+                "relevant_evidence_recall": 0.364,
+                "relevant_evidence_f1": 0.381,
+                "recommended_missing_context_recall": 0.667
+              },
+              "evaluation_note": "Deterministic structural proxies against a rule-based reference; not a human-operator study or a measure of field performance."
+            }
+          }
+        }
+      },
+      "stale_replay": {
+        "status": "blocked_data_quality_or_freshness",
+        "action_for_operator": "Do not use this assessment; verify or restore current sensor data."
+      },
+      "evaluation_rows_preview": [
+        {
+          "timestamp": "2016-05-27 16:00:00",
+          "actual_kwh": 0.46,
+          "forecast_kwh": 0.6665582950036073,
+          "persistence_kwh": 0.61
+        },
+        {
+          "timestamp": "2016-05-27 17:00:00",
+          "actual_kwh": 0.81,
+          "forecast_kwh": 0.621840038780664,
+          "persistence_kwh": 0.46
+        },
+        {
+          "timestamp": "2016-05-27 18:00:00",
+          "actual_kwh": 1.08,
+          "forecast_kwh": 1.5136068835678214,
+          "persistence_kwh": 0.81
+        }
+      ]
+    }
+  ]
+}
